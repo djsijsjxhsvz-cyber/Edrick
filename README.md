@@ -1,0 +1,2 @@
+# Edrick
+Um script saudável ☠️
